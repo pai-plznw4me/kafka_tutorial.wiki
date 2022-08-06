@@ -50,3 +50,22 @@ kafka version < 2.2
 ./kafka-topics --create --zookeeper localhost:2181 --replication-factor 1 -partitions 1 --topic tutorial
 ```
 
+## Producer 
+```
+./kafka-console-producer --broker-list localhost:9092 --topic tutorial
+
+# hello kafka 입력 
+> hello
+> kafka
+```
+
+## Consumer
+```
+./kafka-console-consumer --bootstrap-server localhost:9092 -topic tutorial --from-beginning 
+```
+
+
+tutorial test
+hell
+kafka
+
