@@ -35,10 +35,9 @@ Or, if you don't want/need a background service you can just run:
 install: 11,139 (30 days), 33,082 (90 days), 101,058 (365 days)
 install-on-request: 11,122 (30 days), 33,061 (90 days), 100,996 (365 days)
 build-error: 0 (30 days)
-
-
-## Create topic 
 ```
+
+## 토픽 생성하기
 kafka version > 2.2
 ```
 ./kafka-topics --create --bootstrap-server localhost:9092 --replication-factor 1 -partitions 1 --topic tutorial 
