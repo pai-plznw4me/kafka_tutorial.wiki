@@ -37,7 +37,8 @@ install-on-request: 11,122 (30 days), 33,061 (90 days), 100,996 (365 days)
 build-error: 0 (30 days)
 ```
 
-## 토픽 생성하기
+## kafka broker 생성 및 토픽 생성하기
+
 - 1개 `partition` 생성하기
 kafka version > 2.2
 ```
