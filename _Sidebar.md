@@ -1,5 +1,5 @@
 # Kafka
- - 카프카란?
+ - [카프카란?](https://github.com/pai-plznw4me/kafka_tutorial/wiki/Kafka)
 
 # 카프카 튜토리얼 
  - 설치 및 핸즈온
