@@ -38,6 +38,7 @@ build-error: 0 (30 days)
 ```
 
 ## 토픽 생성하기
+- 1개 `partition` 생성하기
 kafka version > 2.2
 ```
 ./kafka-topics --create --bootstrap-server localhost:9092 --replication-factor 1 -partitions 1 --topic tutorial 
