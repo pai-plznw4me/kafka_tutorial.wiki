@@ -1,4 +1,19 @@
+# Consumer
+```python
+from kafka import KafkaProducer
+producer = KafkaProducer(bootstrap_servers='localhost:9092')
+for _ in range(100):
+    # foobar topic 에 메시지를 전송 합니다.
+    producer.send('foobar', b'some_message_bytes')
 
+future = producer.send('foobar', b'another_message')
+result = future.get(timeout=60)
+producer.flush()
+
+producer.send('foobar', key=b'foo', value=b'bar')
+```
+
+## result debug 시 attribute 목록
 ```
 result = {RecordMetadata: 10} RecordMetadata(topic='foobar', partition=0, topic_partition=TopicPartition(topic='foobar', partition=0), offset=403, timestamp=1659831215429, log_start_offset=0, checksum=None, serialized_key_size=-1, serialized_value_size=15, serialized_header_size=-1)
  checksum = {NoneType} None
