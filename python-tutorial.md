@@ -60,7 +60,7 @@ topic_partition = {TopicPartition: 2} TopicPartition(topic='foobar', partition=0
 ```
 
 # Producer
-```
+```python
 from kafka import KafkaConsumer
 consumer = KafkaConsumer('my_favorite_topic')
 for msg in consumer:
