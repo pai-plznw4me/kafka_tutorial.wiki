@@ -13,6 +13,12 @@ producer.flush()
 producer.send('foobar', key=b'foo', value=b'bar')
 ```
 
+메시지 전송후 terminal 에서 아래 코드 확인 
+```shell 
+./kafka-console-consumer --bootstrap-server localhost:9092 -topic foobar --from-beginning 
+```
+
+
 ## result debug 시 attribute 목록
 ```
 result = {RecordMetadata: 10} RecordMetadata(topic='foobar', partition=0, topic_partition=TopicPartition(topic='foobar', partition=0), offset=403, timestamp=1659831215429, log_start_offset=0, checksum=None, serialized_key_size=-1, serialized_value_size=15, serialized_header_size=-1)
