@@ -1,0 +1,24 @@
+
+```
+result = {RecordMetadata: 10} RecordMetadata(topic='foobar', partition=0, topic_partition=TopicPartition(topic='foobar', partition=0), offset=403, timestamp=1659831215429, log_start_offset=0, checksum=None, serialized_key_size=-1, serialized_value_size=15, serialized_header_size=-1)
+ checksum = {NoneType} None
+log_start_offset = {int} 0
+offset = {int} 403
+partition = {int} 0
+serialized_header_size = {int} -1
+serialized_key_size = {int} -1
+serialized_value_size = {int} 15
+timestamp = {int} 1659831215429
+topic = {str} 'foobar'
+topic_partition = {TopicPartition: 2} TopicPartition(topic='foobar', partition=0)
+00 = {str} 'foobar'
+01 = {int} 0
+02 = {TopicPartition: 2} TopicPartition(topic='foobar', partition=0)
+03 = {int} 403
+04 = {int} 1659831215429
+05 = {int} 0
+06 = {NoneType} None
+07 = {int} -1
+08 = {int} 15
+09 = {int} -1
+```
