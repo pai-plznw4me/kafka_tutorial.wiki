@@ -28,7 +28,7 @@ for i in range(1000):
     producer.send('foobar', b'msg %d' % i)
 ```
 
-메시지 전송후 terminal 에서 아래 코드 확인 
+위 코드 수행후 terminal 에서 Consumer script 을 통해 입력된 정보 확인
 ```shell 
 ./kafka-console-consumer --bootstrap-server localhost:9092 -topic foobar --from-beginning 
 ```
