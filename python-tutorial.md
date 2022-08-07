@@ -12,16 +12,17 @@ producer.flush()
 
 producer.send('foobar', key=b'foo', value=b'bar')
 
-# message을 json 형태로 송부 합니다.
+# json 형태로 송부 합니다.
 import json
 producer = KafkaProducer(value_serializer=lambda v: json.dumps(v).encode('utf-8'))
 producer.send('fizzbuzz', {'foo': 'bar'})
 
-# record의 key 형태를 string 형태로 보냅니다.
-producer = KafkaProducer(key_serializer=str.encode)
-producer.send('flipflap', key='ping', value=b'1234') # b'ping' -> 'pring'
 
-# messages 을 압축해 전송합니다.
+# Serialize string keys
+producer = KafkaProducer(key_serializer=str.encode)
+producer.send('flipflap', key='ping', value=b'1234')
+
+# Compress messages
 producer = KafkaProducer(compression_type='gzip')
 for i in range(1000):
     producer.send('foobar', b'msg %d' % i)
