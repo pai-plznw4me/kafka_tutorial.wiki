@@ -59,7 +59,7 @@ topic_partition = {TopicPartition: 2} TopicPartition(topic='foobar', partition=0
 09 = {int} -1
 ```
 
-# Producer
+# Consumer
 ```python
 from kafka import KafkaConsumer
 consumer = KafkaConsumer('my_favorite_topic')
