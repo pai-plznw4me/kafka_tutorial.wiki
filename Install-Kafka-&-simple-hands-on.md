@@ -37,6 +37,11 @@ install-on-request: 11,122 (30 days), 33,061 (90 days), 100,996 (365 days)
 build-error: 0 (30 days)
 ```
 
+## kafka script 저장 경로로 이동하기
+```
+cd /usr/local/Cellar/kafka/3.2.1/bin
+```
+
 ## kafka broker 생성 및 토픽 생성하기
 
 - 1개 `partition` 생성하기
