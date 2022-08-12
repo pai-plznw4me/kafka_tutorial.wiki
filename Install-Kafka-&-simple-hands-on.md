@@ -63,6 +63,11 @@ kafka version < 2.2
 > hello
 > kafka
 ```
+### 생성된 토픽 리스트 보기
+```shell
+kafka-topics --bootstrap-server localhost:9092 --list
+```
+
 
 ## Consumer
 ```
